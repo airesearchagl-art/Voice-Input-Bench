@@ -14,7 +14,7 @@
     "smoke:aivis": "node scripts/aivis-smoke.mjs"
   },
   "dependencies": {
-    "next": "16.3.4",
+    "next": "16.5.3",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },
